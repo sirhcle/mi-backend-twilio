@@ -1,0 +1,14 @@
+# Ignorar la carpeta de paquetes descargados
+node_modules/
+
+# Ignorar archivos de logs
+*.log
+
+# Ignorar CUALQUIER archivo .json (excepto los de npm)
+*.json
+!package.json
+!package-lock.json
+
+# Ignorar variables de entorno locales (si las llegaras a usar)
+.env
+.env.local
